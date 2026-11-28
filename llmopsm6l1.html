@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latencia y rendimiento · LLMOps</title>
+<meta name="description" content="En un LLM, la latencia no es un número: es una curva. El tiempo hasta el primer token, el ritmo de generación y la cola del percentil 99 determinan si la…">
+<meta name="theme-color" content="#f4f2f7">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/curso.css">
+<script>(function(){try{var t=localStorage.getItem('llmops_theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+</head>
+<body class="is-lesson">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<aside class="sidebar" id="sidebar" aria-label="Temario del curso">
+<a class="brand" href="index.html">
+  <span class="brand-mark">LLMO</span>
+  <span class="brand-text"><strong>LLMOps</strong><span>Gestionar modelos de lenguaje en producción · Edición esencial</span></span>
+</a>
+<div class="side-progress"><div class="side-progress-top"><svg class="ring" viewBox="0 0 46 46" aria-hidden="true"><circle class="ring-bg" cx="23" cy="23" r="18"></circle><circle class="ring-fg" data-ring cx="23" cy="23" r="18"></circle></svg><div class="side-progress-text"><strong><span data-done-count>0</span> de 28 pasos</strong><span>Tu avance</span></div></div></div>
+<nav class="side-nav"><div class="nav-label">Temario · 7 módulos</div>
+<details class="mod" data-module="01">
+<summary>
+  <span class="mod-num">01</span>
+  <span class="mod-name">Del modelo a la producción</span>
+  <span class="mod-count" data-modcount="01">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="01"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm1l1" href="llmopsm1l1.html"><span class="ln">01.1</span><span class="lt">Qué es un modelo de lenguaje</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm1l2" href="llmopsm1l2.html"><span class="ln">01.2</span><span class="lt">Arquitecturas y familias</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm1l3" href="llmopsm1l3.html"><span class="ln">01.3</span><span class="lt">Elegir modelo sin enamorarse</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm1q" href="llmopsm1q.html"><span class="ln">01.4</span><span class="lt">Cierre del módulo 01</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="02">
+<summary>
+  <span class="mod-num">02</span>
+  <span class="mod-name">El marco LLMOps</span>
+  <span class="mod-count" data-modcount="02">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="02"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm2l1" href="llmopsm2l1.html"><span class="ln">02.1</span><span class="lt">Por qué MLOps no basta</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm2l2" href="llmopsm2l2.html"><span class="ln">02.2</span><span class="lt">Los cuatro objetivos</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm2l3" href="llmopsm2l3.html"><span class="ln">02.3</span><span class="lt">Equipos, roles y madurez</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm2q" href="llmopsm2q.html"><span class="ln">02.4</span><span class="lt">Cierre del módulo 02</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="03">
+<summary>
+  <span class="mod-num">03</span>
+  <span class="mod-name">Aplicaciones y casos de uso</span>
+  <span class="mod-count" data-modcount="03">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="03"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm3l1" href="llmopsm3l1.html"><span class="ln">03.1</span><span class="lt">Conocimiento y recuperación</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm3l2" href="llmopsm3l2.html"><span class="ln">03.2</span><span class="lt">Lenguaje, voz y recomendación</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm3l3" href="llmopsm3l3.html"><span class="ln">03.3</span><span class="lt">Agentes y sistemas agénticos</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm3q" href="llmopsm3q.html"><span class="ln">03.4</span><span class="lt">Cierre del módulo 03</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="04">
+<summary>
+  <span class="mod-num">04</span>
+  <span class="mod-name">Datos y contexto</span>
+  <span class="mod-count" data-modcount="04">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="04"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm4l1" href="llmopsm4l1.html"><span class="ln">04.1</span><span class="lt">Ingeniería de datos para LLM</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm4l2" href="llmopsm4l2.html"><span class="ln">04.2</span><span class="lt">Fragmentar, indexar y recuperar</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm4l3" href="llmopsm4l3.html"><span class="ln">04.3</span><span class="lt">Contexto, prompts y adaptación</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm4q" href="llmopsm4q.html"><span class="ln">04.4</span><span class="lt">Cierre del módulo 04</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="05">
+<summary>
+  <span class="mod-num">05</span>
+  <span class="mod-name">Evaluación</span>
+  <span class="mod-count" data-modcount="05">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="05"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm5l1" href="llmopsm5l1.html"><span class="ln">05.1</span><span class="lt">Por qué evaluar es distinto</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm5l2" href="llmopsm5l2.html"><span class="ln">05.2</span><span class="lt">Métodos y conjuntos de evaluación</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm5l3" href="llmopsm5l3.html"><span class="ln">05.3</span><span class="lt">Evaluación en producción y red teaming</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm5q" href="llmopsm5q.html"><span class="ln">05.4</span><span class="lt">Cierre del módulo 05</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="06" open data-current="true">
+<summary>
+  <span class="mod-num">06</span>
+  <span class="mod-name">Inferencia y plataforma</span>
+  <span class="mod-count" data-modcount="06">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="06"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link is-current" data-lesson="llmopsm6l1" href="llmopsm6l1.html" aria-current="page"><span class="ln">06.1</span><span class="lt">Latencia y rendimiento</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm6l2" href="llmopsm6l2.html"><span class="ln">06.2</span><span class="lt">Servir modelos</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm6l3" href="llmopsm6l3.html"><span class="ln">06.3</span><span class="lt">Coste y capacidad</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm6q" href="llmopsm6q.html"><span class="ln">06.4</span><span class="lt">Cierre del módulo 06</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="07">
+<summary>
+  <span class="mod-num">07</span>
+  <span class="mod-name">Operación, gobierno y futuro</span>
+  <span class="mod-count" data-modcount="07">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="07"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm7l1" href="llmopsm7l1.html"><span class="ln">07.1</span><span class="lt">Observabilidad y fiabilidad</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm7l2" href="llmopsm7l2.html"><span class="ln">07.2</span><span class="lt">Seguridad, privacidad y gobierno</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm7l3" href="llmopsm7l3.html"><span class="ln">07.3</span><span class="lt">Madurez, carrera y futuro</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm7q" href="llmopsm7q.html"><span class="ln">07.4</span><span class="lt">Cierre del módulo 07</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+</nav>
+<div class="side-foot"><a href="glosario.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5Z"></path><path d="M4 5.5v16"></path></svg> Glosario</a><a href="progreso.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"></path></svg> Mi progreso</a><a href="LLMOps-Esencial.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"></path></svg> Manual en PDF</a><div class="edition">LLMO · 2025</div></div>
+</aside>
+<div class="overlay" data-overlay></div><main class="main" id="contenido">
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-label="Abrir el temario" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+  <nav class="crumbs" aria-label="Migas de pan"><a href="index.html">Curso</a><span class="sep">/</span><span>Módulo 06</span><span class="sep">/</span><strong>Latencia y rendimiento</strong></nav>
+  <div class="top-actions">
+    <button class="search-btn" type="button" data-search-open aria-label="Buscar en el curso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg><span>Buscar</span><kbd>⌘K</kbd></button>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Cambiar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"></path></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
+  </div>
+  <div class="readbar" data-readbar></div>
+</header>
+<div class="lesson-wrap">
+  <article class="lesson">
+    <header>
+  <div class="kicker">Módulo 06 · Lección 1 de 3</div>
+  <h1>Latencia y rendimiento</h1>
+  <div class="lesson-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 1.8"></path></svg> 11 min de lectura</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5Z"></path><path d="M4 5.5v16M8 7h8M8 11h6"></path></svg> 766 palabras</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="4" y="4" width="6" height="6" rx="1"></rect><rect x="14" y="4" width="6" height="6" rx="1"></rect><rect x="4" y="14" width="6" height="6" rx="1"></rect><rect x="14" y="14" width="6" height="6" rx="1"></rect></svg> 3 apartados</span></div>
+</header>
+    <div class="brief">
+  <div class="brief-k">En esta lección</div>
+  <div><ul><li>Latencia total, tiempo al primer token y tiempo por token miden experiencias distintas</li><li>El throughput y la latencia compiten; el batching mejora uno y puede empeorar el otro</li><li>La cola p99 es donde se rompe la experiencia, no la media</li><li>La caché ahorra coste y tiempo, pero exige claves correctas y control de obsolescencia</li></ul><p>Lee de principio a fin; al terminar, el botón inferior te lleva directo a la siguiente lección.</p></div>
+</div>
+<div class="prose">
+<p class="lead">En un LLM, la latencia no es un número: es una curva. El tiempo hasta el primer token, el ritmo de generación y la cola del percentil 99 determinan si la experiencia se siente instantánea o rota. Optimizar solo la media es la forma más rápida de engañarse.</p>
+<figure class="diagram"><svg viewBox="0 0 840 184" role="img" aria-label="Latencia p50 estable frente a p99 que se dispara"><line x1="62" y1="142" x2="790" y2="142" stroke="#BFC5CF" stroke-width="1.3"/><line x1="62" y1="26" x2="62" y2="142" stroke="#BFC5CF" stroke-width="1.3"/><path d="M 62.0 108.0 L 170.0 107.0 L 285.0 109.0 L 400.0 108.0 L 515.0 110.0 L 630.0 109.0 L 720.0 108.0" fill="none" stroke="#B06A3B" stroke-width="2.2"/><path d="M 62.0 104.0 L 170.0 96.0 L 285.0 78.0 L 400.0 60.0 L 515.0 44.0 L 630.0 38.0 L 720.0 74.0" fill="none" stroke="#5B4B8A" stroke-width="2.2" stroke-dasharray="5 4"/><circle cx="62" cy="108" r="3.2" fill="#B06A3B"/><circle cx="170" cy="107" r="3.2" fill="#B06A3B"/><circle cx="285" cy="109" r="3.2" fill="#B06A3B"/><circle cx="400" cy="108" r="3.2" fill="#B06A3B"/><circle cx="515" cy="110" r="3.2" fill="#B06A3B"/><circle cx="630" cy="109" r="3.2" fill="#B06A3B"/><circle cx="720" cy="108" r="3.2" fill="#B06A3B"/><circle cx="62" cy="104" r="3.2" fill="#5B4B8A"/><circle cx="170" cy="96" r="3.2" fill="#5B4B8A"/><circle cx="285" cy="78" r="3.2" fill="#5B4B8A"/><circle cx="400" cy="60" r="3.2" fill="#5B4B8A"/><circle cx="515" cy="44" r="3.2" fill="#5B4B8A"/><circle cx="630" cy="38" r="3.2" fill="#5B4B8A"/><circle cx="720" cy="74" r="3.2" fill="#5B4B8A"/><text x="62" y="168" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6D7480" text-anchor="start">tráfico</text><text x="54" y="30" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6D7480" text-anchor="end">latencia</text><rect x="560" y="24" width="10" height="3" rx="1.5" fill="#B06A3B"/><text x="578" y="29" font-family="Inter, Arial, sans-serif" font-size="10" fill="#14171C">p50</text><rect x="680" y="24" width="10" height="3" rx="1.5" fill="#5B4B8A"/><text x="698" y="29" font-family="Inter, Arial, sans-serif" font-size="10" fill="#14171C">p99</text></svg><figcaption>El p50 puede parecer estable mientras el p99 se dispara con la carga. La experiencia del usuario vive en la cola, no en la media.</figcaption></figure>
+<h2 id="descomponer-el-tiempo">Descomponer el tiempo</h2>
+<p>Una petición a un LLM atraviesa varias etapas: autenticación, construcción del contexto, recuperación, cola en el proveedor, prefill del prompt, generación de tokens y postprocesado. Cada una aporta latencia y algunas crecen con la longitud. El tiempo hasta el primer token mide la espera inicial; el tiempo por token de salida mide la fluidez; el total mide la duración completa. Los tres importan y no se optimizan igual.</p>
+<p>El prefill procesa el prompt y es más costoso cuanto más largo es el contexto. La generación produce tokens uno a uno y depende del tamaño del modelo y del hardware. La recuperación añade una búsqueda y, si hay reordenación, otra pasada. La red añade ida y vuelta. Sin descomponer el tiempo, es fácil culpar al modelo cuando el cuello de botella está en el índice o en una herramienta lenta.</p>
+<p>El streaming mejora la latencia percibida aunque no reduzca el tiempo total: el usuario ve texto antes y tolera mejor la espera. Pero también expone errores a mitad de respuesta y complica la validación. Si el sistema debe comprobar la salida antes de mostrarla, el streaming y la seguridad compiten. La solución habitual es transmitir texto y validar por capas, aceptando que algunas respuestas se corrijan o se corten.</p>
+<h2 id="rendimiento-y-concurrencia">Rendimiento y concurrencia</h2>
+<p>El throughput mide cuántas peticiones o tokens por segundo puede atender el sistema. No es lo mismo que latencia: un sistema puede procesar muchos tokens por segundo en total y tardar demasiado en cada petición individual. El batching agrupa peticiones para aprovechar la GPU, mejora el throughput y puede aumentar la latencia de cada petición. El equilibrio depende del producto.</p>
+<p>La concurrencia introduce colas. Con carga baja, la latencia es la del modelo; con carga alta, la latencia incluye la espera. Los sistemas maduros usan límites de concurrencia, priorización y degradación controlada. Por ejemplo, reservar capacidad para peticiones interactivas y enviar trabajos por lotes a una cola separada. Sin esa separación, un proceso masivo puede arruinar la experiencia de todos.</p>
+<p>La longitud del contexto y de la respuesta afecta a todo. Un prompt que crece con el historial consume más prefill y más memoria; una respuesta larga multiplica los tokens generados. Medir la latencia sin segmentar por longitud produce promedios engañosos. Segmenta por tipo de petición, longitud de entrada y longitud de salida, y compara siempre en condiciones equivalentes.</p>
+<h2 id="cache-y-optimizacion">Caché y optimización</h2>
+<p>La caché de respuestas evita repetir el mismo trabajo para preguntas idénticas o casi idénticas. Funciona bien en preguntas frecuentes, políticas estables o catálogos que cambian poco. Su riesgo es servir una respuesta obsoleta o personalizada a la persona equivocada. La clave de caché debe incluir el contexto relevante y respetar los permisos; una caché global sin segmentación es una fuga esperando.</p>
+<p>La caché de prefijos reutiliza el procesamiento de un prompt largo que se repite, como un manual de instrucciones o un documento de referencia. Muchos proveedores la ofrecen de forma automática y reducen el coste y la latencia del prefill. Para aprovecharla, conviene colocar la parte estable del contexto al principio y la variable al final. Es un detalle de diseño con impacto directo en la factura.</p>
+<p>Otras técnicas incluyen reducir el número de tokens, resumir el historial, usar modelos más pequeños para tareas simples y limitar la longitud de salida. Ninguna es gratuita: reducir contexto puede perder precisión; limitar la salida puede truncar información. La optimización debe guiarse por una métrica de calidad y otra de coste, no por la intuición de que menos tokens siempre es mejor.</p>
+<aside class="lesson-extra keypoints"><h2 id="ideas-clave">Ideas clave</h2><ul><li>Descompón la latencia por etapa antes de optimizar.</li><li>Mide p50 y p99 segmentados por longitud y tipo de petición.</li><li>Separa tráfico interactivo de trabajos por lotes.</li><li>Diseña la caché con permisos y invalidación desde el principio.</li><li>Coloca el contexto estable al inicio para aprovechar la caché de prefijos.</li></ul></aside>
+<aside class="lesson-extra example"><h2 id="caso">Caso concreto</h2><p>Un asistente jurídico tarda 1,2 segundos de media, pero los usuarios se quejan. Al medir por percentiles descubren que el p99 supera los nueve segundos cuando el documento es largo. Añaden streaming, limitan el contexto a las cláusulas relevantes y mueven la reordenación a un servicio aparte. La media baja poco, pero la percepción mejora porque el primer token llega antes.</p></aside>
+<aside class="lesson-extra caution"><h2 id="cuidado">Cuidado</h2><p>Optimizar la latencia media puede empeorar la experiencia si se recorta la calidad o se ignoran los casos lentos. Un sistema rápido que responde mal no es un sistema rápido.</p></aside>
+</div>
+    <section class="finish">
+  <div class="eyebrow">Siguiente lección</div>
+  <h2>Servir modelos</h2>
+  <p>Continúa la lectura sin volver al índice. También puedes usar la flecha → del teclado.</p>
+  <div class="finish-actions">
+    <a class="btn btn-cream" href="llmopsm6l2.html" data-complete-link="llmopsm6l1">Completar y seguir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    <a class="quiet" href="llmopsm6l2.html">Saltar sin completar</a>
+  </div>
+  <div class="finish-prev"><a href="llmopsm5q.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg> Anterior: Cierre del módulo 05</a></div>
+</section>
+  </article>
+<aside class="toc" aria-label="En esta página"><div class="toc-label">En esta página</div><a href="#descomponer-el-tiempo">Descomponer el tiempo</a><a href="#rendimiento-y-concurrencia">Rendimiento y concurrencia</a><a href="#cache-y-optimizacion">Caché y optimización</a><a href="#ideas-clave">Ideas clave</a><a href="#caso">Caso concreto</a><a href="#cuidado">Cuidado</a></aside>
+</div>
+</main>
+<nav class="dock" aria-label="Navegación entre lecciones">
+  <a class="dock-btn" href="llmopsm5q.html" aria-label="Lección anterior: Cierre del módulo 05" title="Anterior (←)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg></a>
+  <div class="dock-mid"><span>Paso 21 / 28</span><i><b data-dockbar></b></i></div>
+  <a class="dock-next" href="llmopsm6l2.html" title="Siguiente (→)">Siguiente <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</nav>
+<div class="searchbox" data-search role="dialog" aria-modal="true" aria-label="Buscar en el curso">
+  <div class="search-panel">
+    <div class="search-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg><input class="search-input" type="search" placeholder="Busca una lección o un tema…" aria-label="Buscar una lección o un tema" autocomplete="off"><button class="search-close" type="button" data-search-close>ESC</button></div>
+    <div class="search-results"></div>
+    <div class="sr-hint"><span>↑ ↓ para navegar · Enter para abrir</span><span>Esc para cerrar</span></div>
+  </div>
+</div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.LLMOPS={"total":28,"current":"llmopsm6l1","next":{"title":"Servir modelos","href":"llmopsm6l2.html"},"prev":{"title":"Cierre del módulo 05","href":"llmopsm5q.html"},"modules":[{"num":"01","title":"Del modelo a la producción","lessons":[{"id":"llmopsm1l1","num":1,"lnum":1,"title":"Qué es un modelo de lenguaje","href":"llmopsm1l1.html","kind":"lesson","search":"modelo lenguaje fundacional generativo transformer atención token contexto preentrenamiento ajuste fino probabilidad inferencia"},{"id":"llmopsm1l2","num":2,"lnum":2,"title":"Arquitecturas y familias","href":"llmopsm1l2.html","kind":"lesson","search":"arquitectura encoder decoder secuencia secuencia bert gpt t5 espacio estados mamba mezcla expertos modelo pequeño especializado multimodal"},{"id":"llmopsm1l3","num":3,"lnum":3,"title":"Elegir modelo sin enamorarse","href":"llmopsm1l3.html","kind":"lesson","search":"elegir modelo benchmark abierto propietario licencia coste latencia privacidad evaluación portabilidad build buy"},{"id":"llmopsm1q","num":4,"lnum":4,"title":"Cierre del módulo 01","href":"llmopsm1q.html","kind":"quiz","search":"cierre módulo 01 modelo lenguaje transformer arquitectura encoder decoder elección benchmark coste latencia licencia"}]},{"num":"02","title":"El marco LLMOps","lessons":[{"id":"llmopsm2l1","num":1,"lnum":1,"title":"Por qué MLOps no basta","href":"llmopsm2l1.html","kind":"lesson","search":"llmops mlops devops marco operativo diferencias datos escala adaptación evaluación robustez seguridad ciclo vida"},{"id":"llmopsm2l2","num":2,"lnum":2,"title":"Los cuatro objetivos","href":"llmopsm2l2.html","kind":"lesson","search":"objetivos seguridad fiabilidad escalabilidad robustez slo sla kpi latencia throughput disponibilidad métricas tablero"},{"id":"llmopsm2l3","num":3,"lnum":3,"title":"Equipos, roles y madurez","href":"llmopsm2l3.html","kind":"lesson","search":"equipos roles ingeniero llmops datos ia científico plataforma seguridad madurez nivel documentación evaluación gobernanza contratar"},{"id":"llmopsm2q","num":4,"lnum":4,"title":"Cierre del módulo 02","href":"llmopsm2q.html","kind":"quiz","search":"cierre módulo 02 llmops mlops marco operativo objetivos slo sla kpi equipos roles madurez gobernanza"}]},{"num":"03","title":"Aplicaciones y casos de uso","lessons":[{"id":"llmopsm3l1","num":1,"lnum":1,"title":"Conocimiento y recuperación","href":"llmopsm3l1.html","kind":"lesson","search":"rag recuperación conocimiento embeddings índice vectorial fragmentación chunking citas grounding búsqueda híbrida reordenación"},{"id":"llmopsm3l2","num":2,"lnum":2,"title":"Lenguaje, voz y recomendación","href":"llmopsm3l2.html","kind":"lesson","search":"traducción multilingüe voz habla transcripción síntesis recomendación personalización multimodal latencia interrupción"},{"id":"llmopsm3l3","num":3,"lnum":3,"title":"Agentes y sistemas agénticos","href":"llmopsm3l3.html","kind":"lesson","search":"agente agentes herramientas autonomía planificación trayectoria permisos sandbox escalado humano control presupuesto"},{"id":"llmopsm3q","num":4,"lnum":4,"title":"Cierre del módulo 03","href":"llmopsm3q.html","kind":"quiz","search":"cierre módulo 03 rag recuperación traducción voz recomendación agentes herramientas autonomía trayectoria"}]},{"num":"04","title":"Datos y contexto","lessons":[{"id":"llmopsm4l1","num":1,"lnum":1,"title":"Ingeniería de datos para LLM","href":"llmopsm4l1.html","kind":"lesson","search":"datos corpus recolección limpieza deduplicación toxicidad diversidad privacidad anonimización datos sintéticos versionado linaje"},{"id":"llmopsm4l2","num":2,"lnum":2,"title":"Fragmentar, indexar y recuperar","href":"llmopsm4l2.html","kind":"lesson","search":"fragmentación chunking embeddings índice vectorial búsqueda híbrida bm25 reordenación top-k permisos reindexación"},{"id":"llmopsm4l3","num":3,"lnum":3,"title":"Contexto, prompts y adaptación","href":"llmopsm4l3.html","kind":"lesson","search":"contexto prompt sistema few-shot ejemplos ajuste fino lora peft rag grafo conocimiento adaptación formato"},{"id":"llmopsm4q","num":4,"lnum":4,"title":"Cierre del módulo 04","href":"llmopsm4q.html","kind":"quiz","search":"cierre módulo 04 datos corpus fragmentación índice búsqueda permisos prompt rag ajuste lora contexto"}]},{"num":"05","title":"Evaluación","lessons":[{"id":"llmopsm5l1","num":1,"lnum":1,"title":"Por qué evaluar es distinto","href":"llmopsm5l1.html","kind":"lesson","search":"evaluación generativa bleu rouge rúbrica calidad fidelidad formato tarea sistema reproducibilidad umbral"},{"id":"llmopsm5l2","num":2,"lnum":2,"title":"Métodos y conjuntos de evaluación","href":"llmopsm5l2.html","kind":"lesson","search":"conjunto dorado evaluación jueces automáticos llm as judge rúbrica calibración revisión humana contrato esquema regresión seguridad"},{"id":"llmopsm5l3","num":3,"lnum":3,"title":"Evaluación en producción y red teaming","href":"llmopsm5l3.html","kind":"lesson","search":"producción evaluación online a b canary feedback deriva datos modelo red teaming seguridad inyección prompt incidente"},{"id":"llmopsm5q","num":4,"lnum":4,"title":"Cierre del módulo 05","href":"llmopsm5q.html","kind":"quiz","search":"cierre módulo 05 evaluación conjunto dorado jueces rúbrica calibración producción deriva red teaming seguridad"}]},{"num":"06","title":"Inferencia y plataforma","lessons":[{"id":"llmopsm6l1","num":1,"lnum":1,"title":"Latencia y rendimiento","href":"llmopsm6l1.html","kind":"lesson","search":"latencia tiempo primer token throughput p50 p99 batching concurrencia streaming caché prefijos contexto rendimiento"},{"id":"llmopsm6l2","num":2,"lnum":2,"title":"Servir modelos","href":"llmopsm6l2.html","kind":"lesson","search":"servir modelos api gestionada autohospedaje gpu cuantización destilación vllm tgi batching autoescalado capacidad"},{"id":"llmopsm6l3","num":3,"lnum":3,"title":"Coste y capacidad","href":"llmopsm6l3.html","kind":"lesson","search":"coste tokens tarea economía unitaria enrutamiento cascada presupuesto capacidad planificación margen proveedor"},{"id":"llmopsm6q","num":4,"lnum":4,"title":"Cierre del módulo 06","href":"llmopsm6q.html","kind":"quiz","search":"cierre módulo 06 latencia throughput serving gpu cuantización autoescalado coste enrutamiento capacidad"}]},{"num":"07","title":"Operación, gobierno y futuro","lessons":[{"id":"llmopsm7l1","num":1,"lnum":1,"title":"Observabilidad y fiabilidad","href":"llmopsm7l1.html","kind":"lesson","search":"observabilidad trazas logs métricas fiabilidad incidente postmortem reversión degradación respaldo alerta slo"},{"id":"llmopsm7l2","num":2,"lnum":2,"title":"Seguridad, privacidad y gobierno","href":"llmopsm7l2.html","kind":"lesson","search":"seguridad privacidad gobierno inyección prompt fuga datos permisos rgpd hipaa guardrail auditoría anonimización proveedor"},{"id":"llmopsm7l3","num":3,"lnum":3,"title":"Madurez, carrera y futuro","href":"llmopsm7l3.html","kind":"lesson","search":"madurez carrera futuro llmops mezcla expertos memoria grafo neurosimbiótico regulación evaluación habilidades equipo"},{"id":"llmopsm7q","num":4,"lnum":4,"title":"Cierre del módulo 07","href":"llmopsm7q.html","kind":"quiz","search":"cierre módulo 07 observabilidad seguridad gobierno madurez futuro carrera trazas permisos auditoría"}]}]};</script>
+<script src="js/curso.js"></script>
+</body>
+</html>

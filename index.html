@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLMOps · Gestionar modelos de lenguaje en producción · Edición esencial</title>
+<meta name="description" content="Edición esencial en español de «LLMOps: Managing Large Language Models in Production», de Abi Aryan: fundamentos de los modelos de lenguaje, el marco operativo, aplicaciones, datos y contexto, evaluación, inferencia, coste, seguridad y gobierno, con texto y diagramas originales.">
+<meta name="theme-color" content="#f4f2f7">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/curso.css">
+<script>(function(){try{var t=localStorage.getItem('llmops_theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+</head>
+<body class="is-home">
+<a class="skip" href="#temario">Saltar al temario</a>
+
+<div class="overlay" data-overlay></div><header class="masthead">
+<a class="brand" href="index.html">
+  <span class="brand-mark">LLMO</span>
+  <span class="brand-text"><strong>LLMOps</strong><span>Gestionar modelos de lenguaje en producción · Edición esencial</span></span>
+</a>
+  <nav class="mast-nav" aria-label="Principal"><a href="#temario">Temario</a><a href="#metodo">Método</a><a href="glosario.html">Glosario</a><a href="progreso.html">Mi progreso</a></nav>
+  <div class="mast-actions">
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Cambiar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"></path></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
+    <a class="mast-cta" href="llmopsm1l1.html">Empezar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div>
+    <span class="eyebrow">Edición esencial · 2025</span>
+    <h1>De la demo<br>a la <em>operación</em>.</h1>
+    <p class="lede">La edición esencial de <em>LLMOps: Managing Large Language Models in Production</em>: fundamentos de los modelos de lenguaje, el marco LLMOps, aplicaciones, datos y contexto, evaluación, inferencia, coste, seguridad y gobierno. Siete módulos, 21 lecciones y las decisiones que convierten un prototipo en un servicio fiable.</p>
+    <div class="hero-actions">
+      <a class="btn btn-ink" href="llmopsm1l1.html">Abrir la primera lección <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+      <a class="btn btn-line" href="LLMOps-Esencial.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"></path></svg> Descargar el PDF</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><b>21</b><span>Lecciones</span></div>
+      <div class="hero-stat"><b>7</b><span>Módulos</span></div>
+      <div class="hero-stat"><b>5,0 h</b><span>De lectura</span></div>
+      <div class="hero-stat"><b>21</b><span>Diagramas</span></div>
+    </div>
+  </div>
+  <aside class="pass" aria-label="Tu progreso en el curso">
+    <div class="pass-top"><span class="eyebrow">Pase de estudiante</span><span class="pass-edition">LLMO · 2025<br>Español</span></div>
+    <div class="pass-main"><span class="pass-big">28</span><span class="pass-big-label">pasos<br>por recorrer</span></div>
+    <p class="pass-desc">Tu avance se guarda en este navegador. Empieza por donde quieras: el curso está pensado para leerse en orden.</p>
+    <div class="pass-progress"><div class="bar"><i data-bar></i></div><span><b data-done-count>0</b> / 28</span></div>
+    <div class="pass-actions">
+      <a class="btn btn-cream" data-resume href="llmopsm1l1.html"><span><span data-resume-label>Empezar el curso</span><br><small style="font-weight:500;opacity:.7;font-size:10px" data-resume-title>Qué es un modelo de lenguaje</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+      <a class="btn btn-line" style="border-color:rgba(255,255,255,.22);color:#e9e1d1" href="LLMOps-Esencial.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"></path></svg> PDF</a>
+    </div>
+    <div class="pass-note"><span>7 evaluaciones</span><span>Acceso libre</span></div>
+  </aside>
+</section>
+
+<section class="section" id="temario">
+  <div class="section-head">
+    <div><span class="eyebrow">Plan de estudios</span><h2>Todo el temario, a la vista.</h2></div>
+    <p>Siete módulos que recorren el ciclo completo: modelo, marco operativo, aplicaciones, datos, evaluación, plataforma y gobierno.</p>
+    <button class="text-toggle" type="button" data-toggle-all>Contraer el temario</button>
+  </div>
+  <details class="module" data-module="01" open>
+  <summary>
+    <span class="module-num">01</span>
+    <span class="module-title-wrap"><span class="module-title">Del modelo a la producción</span><span class="module-sub">Qué es un LLM, cómo está construido y qué criterios usar para elegir uno</span></span>
+    <span class="module-meta">4 sesiones · 0,7 h<br><span data-modcount="01">0/4</span> completadas</span>
+    <svg class="module-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 9 6 6 6-6"></path></svg>
+  </summary>
+  <div class="module-progress" aria-hidden="true"><i data-modbar="01"></i></div>
+  <div class="module-body"><a class="row" data-lesson-row="llmopsm1l1" href="llmopsm1l1.html">
+  <span class="row-num">01.1</span>
+  <span class="row-title">Qué es un modelo de lenguaje</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm1l2" href="llmopsm1l2.html">
+  <span class="row-num">01.2</span>
+  <span class="row-title">Arquitecturas y familias</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm1l3" href="llmopsm1l3.html">
+  <span class="row-num">01.3</span>
+  <span class="row-title">Elegir modelo sin enamorarse</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row quiz" data-lesson-row="llmopsm1q" href="llmopsm1q.html">
+  <span class="row-num">01.4</span>
+  <span class="row-title">Cierre del módulo 01</span>
+  <span class="row-type">Examen</span>
+  <span class="row-time">10 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a></div>
+</details><details class="module" data-module="02" open>
+  <summary>
+    <span class="module-num">02</span>
+    <span class="module-title-wrap"><span class="module-title">El marco LLMOps</span><span class="module-sub">Qué cambia frente a MLOps, cómo medir el servicio y cómo crecer en madurez</span></span>
+    <span class="module-meta">4 sesiones · 0,7 h<br><span data-modcount="02">0/4</span> completadas</span>
+    <svg class="module-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 9 6 6 6-6"></path></svg>
+  </summary>
+  <div class="module-progress" aria-hidden="true"><i data-modbar="02"></i></div>
+  <div class="module-body"><a class="row" data-lesson-row="llmopsm2l1" href="llmopsm2l1.html">
+  <span class="row-num">02.1</span>
+  <span class="row-title">Por qué MLOps no basta</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm2l2" href="llmopsm2l2.html">
+  <span class="row-num">02.2</span>
+  <span class="row-title">Los cuatro objetivos</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm2l3" href="llmopsm2l3.html">
+  <span class="row-num">02.3</span>
+  <span class="row-title">Equipos, roles y madurez</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row quiz" data-lesson-row="llmopsm2q" href="llmopsm2q.html">
+  <span class="row-num">02.4</span>
+  <span class="row-title">Cierre del módulo 02</span>
+  <span class="row-type">Examen</span>
+  <span class="row-time">10 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a></div>
+</details><details class="module" data-module="03" open>
+  <summary>
+    <span class="module-num">03</span>
+    <span class="module-title-wrap"><span class="module-title">Aplicaciones y casos de uso</span><span class="module-sub">Recuperación, voz, recomendación y agentes: qué aporta cada patrón y qué exige operar</span></span>
+    <span class="module-meta">4 sesiones · 0,7 h<br><span data-modcount="03">0/4</span> completadas</span>
+    <svg class="module-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 9 6 6 6-6"></path></svg>
+  </summary>
+  <div class="module-progress" aria-hidden="true"><i data-modbar="03"></i></div>
+  <div class="module-body"><a class="row" data-lesson-row="llmopsm3l1" href="llmopsm3l1.html">
+  <span class="row-num">03.1</span>
+  <span class="row-title">Conocimiento y recuperación</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm3l2" href="llmopsm3l2.html">
+  <span class="row-num">03.2</span>
+  <span class="row-title">Lenguaje, voz y recomendación</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm3l3" href="llmopsm3l3.html">
+  <span class="row-num">03.3</span>
+  <span class="row-title">Agentes y sistemas agénticos</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row quiz" data-lesson-row="llmopsm3q" href="llmopsm3q.html">
+  <span class="row-num">03.4</span>
+  <span class="row-title">Cierre del módulo 03</span>
+  <span class="row-type">Examen</span>
+  <span class="row-time">10 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a></div>
+</details><details class="module" data-module="04" open>
+  <summary>
+    <span class="module-num">04</span>
+    <span class="module-title-wrap"><span class="module-title">Datos y contexto</span><span class="module-sub">Preparar el corpus, recuperar la evidencia y decidir cuándo adaptar el modelo</span></span>
+    <span class="module-meta">4 sesiones · 0,7 h<br><span data-modcount="04">0/4</span> completadas</span>
+    <svg class="module-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 9 6 6 6-6"></path></svg>
+  </summary>
+  <div class="module-progress" aria-hidden="true"><i data-modbar="04"></i></div>
+  <div class="module-body"><a class="row" data-lesson-row="llmopsm4l1" href="llmopsm4l1.html">
+  <span class="row-num">04.1</span>
+  <span class="row-title">Ingeniería de datos para LLM</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm4l2" href="llmopsm4l2.html">
+  <span class="row-num">04.2</span>
+  <span class="row-title">Fragmentar, indexar y recuperar</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm4l3" href="llmopsm4l3.html">
+  <span class="row-num">04.3</span>
+  <span class="row-title">Contexto, prompts y adaptación</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row quiz" data-lesson-row="llmopsm4q" href="llmopsm4q.html">
+  <span class="row-num">04.4</span>
+  <span class="row-title">Cierre del módulo 04</span>
+  <span class="row-type">Examen</span>
+  <span class="row-time">10 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a></div>
+</details><details class="module" data-module="05" open>
+  <summary>
+    <span class="module-num">05</span>
+    <span class="module-title-wrap"><span class="module-title">Evaluación</span><span class="module-sub">Medir calidad, seguridad y utilidad antes y después de desplegar</span></span>
+    <span class="module-meta">4 sesiones · 0,7 h<br><span data-modcount="05">0/4</span> completadas</span>
+    <svg class="module-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 9 6 6 6-6"></path></svg>
+  </summary>
+  <div class="module-progress" aria-hidden="true"><i data-modbar="05"></i></div>
+  <div class="module-body"><a class="row" data-lesson-row="llmopsm5l1" href="llmopsm5l1.html">
+  <span class="row-num">05.1</span>
+  <span class="row-title">Por qué evaluar es distinto</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm5l2" href="llmopsm5l2.html">
+  <span class="row-num">05.2</span>
+  <span class="row-title">Métodos y conjuntos de evaluación</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm5l3" href="llmopsm5l3.html">
+  <span class="row-num">05.3</span>
+  <span class="row-title">Evaluación en producción y red teaming</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row quiz" data-lesson-row="llmopsm5q" href="llmopsm5q.html">
+  <span class="row-num">05.4</span>
+  <span class="row-title">Cierre del módulo 05</span>
+  <span class="row-type">Examen</span>
+  <span class="row-time">10 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a></div>
+</details><details class="module" data-module="06" open>
+  <summary>
+    <span class="module-num">06</span>
+    <span class="module-title-wrap"><span class="module-title">Inferencia y plataforma</span><span class="module-sub">Latencia, serving, capacidad y coste real de poner un modelo a escala</span></span>
+    <span class="module-meta">4 sesiones · 0,7 h<br><span data-modcount="06">0/4</span> completadas</span>
+    <svg class="module-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 9 6 6 6-6"></path></svg>
+  </summary>
+  <div class="module-progress" aria-hidden="true"><i data-modbar="06"></i></div>
+  <div class="module-body"><a class="row" data-lesson-row="llmopsm6l1" href="llmopsm6l1.html">
+  <span class="row-num">06.1</span>
+  <span class="row-title">Latencia y rendimiento</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm6l2" href="llmopsm6l2.html">
+  <span class="row-num">06.2</span>
+  <span class="row-title">Servir modelos</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm6l3" href="llmopsm6l3.html">
+  <span class="row-num">06.3</span>
+  <span class="row-title">Coste y capacidad</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row quiz" data-lesson-row="llmopsm6q" href="llmopsm6q.html">
+  <span class="row-num">06.4</span>
+  <span class="row-title">Cierre del módulo 06</span>
+  <span class="row-type">Examen</span>
+  <span class="row-time">10 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a></div>
+</details><details class="module" data-module="07" open>
+  <summary>
+    <span class="module-num">07</span>
+    <span class="module-title-wrap"><span class="module-title">Operación, gobierno y futuro</span><span class="module-sub">Observar el sistema, protegerlo y preparar lo que viene</span></span>
+    <span class="module-meta">4 sesiones · 0,7 h<br><span data-modcount="07">0/4</span> completadas</span>
+    <svg class="module-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 9 6 6 6-6"></path></svg>
+  </summary>
+  <div class="module-progress" aria-hidden="true"><i data-modbar="07"></i></div>
+  <div class="module-body"><a class="row" data-lesson-row="llmopsm7l1" href="llmopsm7l1.html">
+  <span class="row-num">07.1</span>
+  <span class="row-title">Observabilidad y fiabilidad</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm7l2" href="llmopsm7l2.html">
+  <span class="row-num">07.2</span>
+  <span class="row-title">Seguridad, privacidad y gobierno</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row" data-lesson-row="llmopsm7l3" href="llmopsm7l3.html">
+  <span class="row-num">07.3</span>
+  <span class="row-title">Madurez, carrera y futuro</span>
+  <span class="row-type">Lección</span>
+  <span class="row-time">11 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a><a class="row quiz" data-lesson-row="llmopsm7q" href="llmopsm7q.html">
+  <span class="row-num">07.4</span>
+  <span class="row-title">Cierre del módulo 07</span>
+  <span class="row-type">Examen</span>
+  <span class="row-time">10 min</span>
+  <span class="row-check" aria-hidden="true"></span>
+</a></div>
+</details>
+</section>
+
+<section class="section" id="metodo">
+  <div class="section-head">
+    <div><span class="eyebrow">Cómo está pensado</span><h2>Leer, decidir, aplicar.</h2></div>
+    <p>Una experiencia de lectura continua: sin botones que te devuelvan al inicio y sin callejones sin salida.</p>
+  </div>
+  <div class="method-grid">
+    <div class="method"><span class="n">01</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg><h3>Avanza sin fricción</h3><p>Cada lección termina con «Completar y seguir». También puedes usar las flechas del teclado.</p></div>
+    <div class="method"><span class="n">02</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"></path></svg><h3>Decide con criterio</h3><p>Al cerrar cada módulo, una evaluación de cuatro preguntas y ejercicios para llevar las ideas a tu contexto.</p></div>
+    <div class="method"><span class="n">03</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"></path></svg><h3>Llévatelo contigo</h3><p>El manual esencial en PDF incluye todo el curso, con los diagramas y el glosario, para consultarlo sin conexión.</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div><span class="eyebrow" style="color:#c3b8e6">Sigue profundizando</span><h2>Un modelo no es un producto.</h2><p>Este manual convierte los temas de <em>LLMOps: Managing Large Language Models in Production</em> en un recorrido práctico: arquitectura, datos, evaluación, inferencia, coste, seguridad y operación. Úsalo para construir sistemas que funcionan en producción, no solo en la demostración.</p></div>
+    <div class="foot-links"><a href="llmopsm1l1.html">Empezar el curso →</a><a href="glosario.html">Glosario de términos →</a><a href="progreso.html">Mi progreso →</a><a href="LLMOps-Esencial.pdf">Manual en PDF →</a></div>
+  </div>
+  <div class="foot-bottom"><span>LLMOps · Gestionar modelos de lenguaje en producción · Edición esencial · 2025</span><span>Manual original · Temas de Abi Aryan</span></div>
+</footer>
+<div class="searchbox" data-search role="dialog" aria-modal="true" aria-label="Buscar en el curso">
+  <div class="search-panel">
+    <div class="search-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg><input class="search-input" type="search" placeholder="Busca una lección o un tema…" aria-label="Buscar una lección o un tema" autocomplete="off"><button class="search-close" type="button" data-search-close>ESC</button></div>
+    <div class="search-results"></div>
+    <div class="sr-hint"><span>↑ ↓ para navegar · Enter para abrir</span><span>Esc para cerrar</span></div>
+  </div>
+</div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.LLMOPS={"total":28,"current":null,"next":null,"prev":null,"modules":[{"num":"01","title":"Del modelo a la producción","lessons":[{"id":"llmopsm1l1","num":1,"lnum":1,"title":"Qué es un modelo de lenguaje","href":"llmopsm1l1.html","kind":"lesson","search":"modelo lenguaje fundacional generativo transformer atención token contexto preentrenamiento ajuste fino probabilidad inferencia"},{"id":"llmopsm1l2","num":2,"lnum":2,"title":"Arquitecturas y familias","href":"llmopsm1l2.html","kind":"lesson","search":"arquitectura encoder decoder secuencia secuencia bert gpt t5 espacio estados mamba mezcla expertos modelo pequeño especializado multimodal"},{"id":"llmopsm1l3","num":3,"lnum":3,"title":"Elegir modelo sin enamorarse","href":"llmopsm1l3.html","kind":"lesson","search":"elegir modelo benchmark abierto propietario licencia coste latencia privacidad evaluación portabilidad build buy"},{"id":"llmopsm1q","num":4,"lnum":4,"title":"Cierre del módulo 01","href":"llmopsm1q.html","kind":"quiz","search":"cierre módulo 01 modelo lenguaje transformer arquitectura encoder decoder elección benchmark coste latencia licencia"}]},{"num":"02","title":"El marco LLMOps","lessons":[{"id":"llmopsm2l1","num":1,"lnum":1,"title":"Por qué MLOps no basta","href":"llmopsm2l1.html","kind":"lesson","search":"llmops mlops devops marco operativo diferencias datos escala adaptación evaluación robustez seguridad ciclo vida"},{"id":"llmopsm2l2","num":2,"lnum":2,"title":"Los cuatro objetivos","href":"llmopsm2l2.html","kind":"lesson","search":"objetivos seguridad fiabilidad escalabilidad robustez slo sla kpi latencia throughput disponibilidad métricas tablero"},{"id":"llmopsm2l3","num":3,"lnum":3,"title":"Equipos, roles y madurez","href":"llmopsm2l3.html","kind":"lesson","search":"equipos roles ingeniero llmops datos ia científico plataforma seguridad madurez nivel documentación evaluación gobernanza contratar"},{"id":"llmopsm2q","num":4,"lnum":4,"title":"Cierre del módulo 02","href":"llmopsm2q.html","kind":"quiz","search":"cierre módulo 02 llmops mlops marco operativo objetivos slo sla kpi equipos roles madurez gobernanza"}]},{"num":"03","title":"Aplicaciones y casos de uso","lessons":[{"id":"llmopsm3l1","num":1,"lnum":1,"title":"Conocimiento y recuperación","href":"llmopsm3l1.html","kind":"lesson","search":"rag recuperación conocimiento embeddings índice vectorial fragmentación chunking citas grounding búsqueda híbrida reordenación"},{"id":"llmopsm3l2","num":2,"lnum":2,"title":"Lenguaje, voz y recomendación","href":"llmopsm3l2.html","kind":"lesson","search":"traducción multilingüe voz habla transcripción síntesis recomendación personalización multimodal latencia interrupción"},{"id":"llmopsm3l3","num":3,"lnum":3,"title":"Agentes y sistemas agénticos","href":"llmopsm3l3.html","kind":"lesson","search":"agente agentes herramientas autonomía planificación trayectoria permisos sandbox escalado humano control presupuesto"},{"id":"llmopsm3q","num":4,"lnum":4,"title":"Cierre del módulo 03","href":"llmopsm3q.html","kind":"quiz","search":"cierre módulo 03 rag recuperación traducción voz recomendación agentes herramientas autonomía trayectoria"}]},{"num":"04","title":"Datos y contexto","lessons":[{"id":"llmopsm4l1","num":1,"lnum":1,"title":"Ingeniería de datos para LLM","href":"llmopsm4l1.html","kind":"lesson","search":"datos corpus recolección limpieza deduplicación toxicidad diversidad privacidad anonimización datos sintéticos versionado linaje"},{"id":"llmopsm4l2","num":2,"lnum":2,"title":"Fragmentar, indexar y recuperar","href":"llmopsm4l2.html","kind":"lesson","search":"fragmentación chunking embeddings índice vectorial búsqueda híbrida bm25 reordenación top-k permisos reindexación"},{"id":"llmopsm4l3","num":3,"lnum":3,"title":"Contexto, prompts y adaptación","href":"llmopsm4l3.html","kind":"lesson","search":"contexto prompt sistema few-shot ejemplos ajuste fino lora peft rag grafo conocimiento adaptación formato"},{"id":"llmopsm4q","num":4,"lnum":4,"title":"Cierre del módulo 04","href":"llmopsm4q.html","kind":"quiz","search":"cierre módulo 04 datos corpus fragmentación índice búsqueda permisos prompt rag ajuste lora contexto"}]},{"num":"05","title":"Evaluación","lessons":[{"id":"llmopsm5l1","num":1,"lnum":1,"title":"Por qué evaluar es distinto","href":"llmopsm5l1.html","kind":"lesson","search":"evaluación generativa bleu rouge rúbrica calidad fidelidad formato tarea sistema reproducibilidad umbral"},{"id":"llmopsm5l2","num":2,"lnum":2,"title":"Métodos y conjuntos de evaluación","href":"llmopsm5l2.html","kind":"lesson","search":"conjunto dorado evaluación jueces automáticos llm as judge rúbrica calibración revisión humana contrato esquema regresión seguridad"},{"id":"llmopsm5l3","num":3,"lnum":3,"title":"Evaluación en producción y red teaming","href":"llmopsm5l3.html","kind":"lesson","search":"producción evaluación online a b canary feedback deriva datos modelo red teaming seguridad inyección prompt incidente"},{"id":"llmopsm5q","num":4,"lnum":4,"title":"Cierre del módulo 05","href":"llmopsm5q.html","kind":"quiz","search":"cierre módulo 05 evaluación conjunto dorado jueces rúbrica calibración producción deriva red teaming seguridad"}]},{"num":"06","title":"Inferencia y plataforma","lessons":[{"id":"llmopsm6l1","num":1,"lnum":1,"title":"Latencia y rendimiento","href":"llmopsm6l1.html","kind":"lesson","search":"latencia tiempo primer token throughput p50 p99 batching concurrencia streaming caché prefijos contexto rendimiento"},{"id":"llmopsm6l2","num":2,"lnum":2,"title":"Servir modelos","href":"llmopsm6l2.html","kind":"lesson","search":"servir modelos api gestionada autohospedaje gpu cuantización destilación vllm tgi batching autoescalado capacidad"},{"id":"llmopsm6l3","num":3,"lnum":3,"title":"Coste y capacidad","href":"llmopsm6l3.html","kind":"lesson","search":"coste tokens tarea economía unitaria enrutamiento cascada presupuesto capacidad planificación margen proveedor"},{"id":"llmopsm6q","num":4,"lnum":4,"title":"Cierre del módulo 06","href":"llmopsm6q.html","kind":"quiz","search":"cierre módulo 06 latencia throughput serving gpu cuantización autoescalado coste enrutamiento capacidad"}]},{"num":"07","title":"Operación, gobierno y futuro","lessons":[{"id":"llmopsm7l1","num":1,"lnum":1,"title":"Observabilidad y fiabilidad","href":"llmopsm7l1.html","kind":"lesson","search":"observabilidad trazas logs métricas fiabilidad incidente postmortem reversión degradación respaldo alerta slo"},{"id":"llmopsm7l2","num":2,"lnum":2,"title":"Seguridad, privacidad y gobierno","href":"llmopsm7l2.html","kind":"lesson","search":"seguridad privacidad gobierno inyección prompt fuga datos permisos rgpd hipaa guardrail auditoría anonimización proveedor"},{"id":"llmopsm7l3","num":3,"lnum":3,"title":"Madurez, carrera y futuro","href":"llmopsm7l3.html","kind":"lesson","search":"madurez carrera futuro llmops mezcla expertos memoria grafo neurosimbiótico regulación evaluación habilidades equipo"},{"id":"llmopsm7q","num":4,"lnum":4,"title":"Cierre del módulo 07","href":"llmopsm7q.html","kind":"quiz","search":"cierre módulo 07 observabilidad seguridad gobierno madurez futuro carrera trazas permisos auditoría"}]}]};</script>
+<script src="js/curso.js"></script>
+</body>
+</html>

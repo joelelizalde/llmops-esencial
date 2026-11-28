@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Métodos y conjuntos de evaluación · LLMOps</title>
+<meta name="description" content="Una batería de evaluación útil combina casos reales, rúbricas claras y varias formas de puntuar. La revisión humana aporta criterio; los jueces automáticos…">
+<meta name="theme-color" content="#f4f2f7">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/curso.css">
+<script>(function(){try{var t=localStorage.getItem('llmops_theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+</head>
+<body class="is-lesson">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<aside class="sidebar" id="sidebar" aria-label="Temario del curso">
+<a class="brand" href="index.html">
+  <span class="brand-mark">LLMO</span>
+  <span class="brand-text"><strong>LLMOps</strong><span>Gestionar modelos de lenguaje en producción · Edición esencial</span></span>
+</a>
+<div class="side-progress"><div class="side-progress-top"><svg class="ring" viewBox="0 0 46 46" aria-hidden="true"><circle class="ring-bg" cx="23" cy="23" r="18"></circle><circle class="ring-fg" data-ring cx="23" cy="23" r="18"></circle></svg><div class="side-progress-text"><strong><span data-done-count>0</span> de 28 pasos</strong><span>Tu avance</span></div></div></div>
+<nav class="side-nav"><div class="nav-label">Temario · 7 módulos</div>
+<details class="mod" data-module="01">
+<summary>
+  <span class="mod-num">01</span>
+  <span class="mod-name">Del modelo a la producción</span>
+  <span class="mod-count" data-modcount="01">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="01"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm1l1" href="llmopsm1l1.html"><span class="ln">01.1</span><span class="lt">Qué es un modelo de lenguaje</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm1l2" href="llmopsm1l2.html"><span class="ln">01.2</span><span class="lt">Arquitecturas y familias</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm1l3" href="llmopsm1l3.html"><span class="ln">01.3</span><span class="lt">Elegir modelo sin enamorarse</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm1q" href="llmopsm1q.html"><span class="ln">01.4</span><span class="lt">Cierre del módulo 01</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="02">
+<summary>
+  <span class="mod-num">02</span>
+  <span class="mod-name">El marco LLMOps</span>
+  <span class="mod-count" data-modcount="02">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="02"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm2l1" href="llmopsm2l1.html"><span class="ln">02.1</span><span class="lt">Por qué MLOps no basta</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm2l2" href="llmopsm2l2.html"><span class="ln">02.2</span><span class="lt">Los cuatro objetivos</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm2l3" href="llmopsm2l3.html"><span class="ln">02.3</span><span class="lt">Equipos, roles y madurez</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm2q" href="llmopsm2q.html"><span class="ln">02.4</span><span class="lt">Cierre del módulo 02</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="03">
+<summary>
+  <span class="mod-num">03</span>
+  <span class="mod-name">Aplicaciones y casos de uso</span>
+  <span class="mod-count" data-modcount="03">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="03"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm3l1" href="llmopsm3l1.html"><span class="ln">03.1</span><span class="lt">Conocimiento y recuperación</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm3l2" href="llmopsm3l2.html"><span class="ln">03.2</span><span class="lt">Lenguaje, voz y recomendación</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm3l3" href="llmopsm3l3.html"><span class="ln">03.3</span><span class="lt">Agentes y sistemas agénticos</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm3q" href="llmopsm3q.html"><span class="ln">03.4</span><span class="lt">Cierre del módulo 03</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="04">
+<summary>
+  <span class="mod-num">04</span>
+  <span class="mod-name">Datos y contexto</span>
+  <span class="mod-count" data-modcount="04">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="04"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm4l1" href="llmopsm4l1.html"><span class="ln">04.1</span><span class="lt">Ingeniería de datos para LLM</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm4l2" href="llmopsm4l2.html"><span class="ln">04.2</span><span class="lt">Fragmentar, indexar y recuperar</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm4l3" href="llmopsm4l3.html"><span class="ln">04.3</span><span class="lt">Contexto, prompts y adaptación</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm4q" href="llmopsm4q.html"><span class="ln">04.4</span><span class="lt">Cierre del módulo 04</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="05" open data-current="true">
+<summary>
+  <span class="mod-num">05</span>
+  <span class="mod-name">Evaluación</span>
+  <span class="mod-count" data-modcount="05">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="05"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm5l1" href="llmopsm5l1.html"><span class="ln">05.1</span><span class="lt">Por qué evaluar es distinto</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link is-current" data-lesson="llmopsm5l2" href="llmopsm5l2.html" aria-current="page"><span class="ln">05.2</span><span class="lt">Métodos y conjuntos de evaluación</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm5l3" href="llmopsm5l3.html"><span class="ln">05.3</span><span class="lt">Evaluación en producción y red teaming</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm5q" href="llmopsm5q.html"><span class="ln">05.4</span><span class="lt">Cierre del módulo 05</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="06">
+<summary>
+  <span class="mod-num">06</span>
+  <span class="mod-name">Inferencia y plataforma</span>
+  <span class="mod-count" data-modcount="06">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="06"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm6l1" href="llmopsm6l1.html"><span class="ln">06.1</span><span class="lt">Latencia y rendimiento</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm6l2" href="llmopsm6l2.html"><span class="ln">06.2</span><span class="lt">Servir modelos</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm6l3" href="llmopsm6l3.html"><span class="ln">06.3</span><span class="lt">Coste y capacidad</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm6q" href="llmopsm6q.html"><span class="ln">06.4</span><span class="lt">Cierre del módulo 06</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="07">
+<summary>
+  <span class="mod-num">07</span>
+  <span class="mod-name">Operación, gobierno y futuro</span>
+  <span class="mod-count" data-modcount="07">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="07"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="llmopsm7l1" href="llmopsm7l1.html"><span class="ln">07.1</span><span class="lt">Observabilidad y fiabilidad</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm7l2" href="llmopsm7l2.html"><span class="ln">07.2</span><span class="lt">Seguridad, privacidad y gobierno</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="llmopsm7l3" href="llmopsm7l3.html"><span class="ln">07.3</span><span class="lt">Madurez, carrera y futuro</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="llmopsm7q" href="llmopsm7q.html"><span class="ln">07.4</span><span class="lt">Cierre del módulo 07</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+</nav>
+<div class="side-foot"><a href="glosario.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5Z"></path><path d="M4 5.5v16"></path></svg> Glosario</a><a href="progreso.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"></path></svg> Mi progreso</a><a href="LLMOps-Esencial.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"></path></svg> Manual en PDF</a><div class="edition">LLMO · 2025</div></div>
+</aside>
+<div class="overlay" data-overlay></div><main class="main" id="contenido">
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-label="Abrir el temario" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+  <nav class="crumbs" aria-label="Migas de pan"><a href="index.html">Curso</a><span class="sep">/</span><span>Módulo 05</span><span class="sep">/</span><strong>Métodos y conjuntos de evaluación</strong></nav>
+  <div class="top-actions">
+    <button class="search-btn" type="button" data-search-open aria-label="Buscar en el curso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg><span>Buscar</span><kbd>⌘K</kbd></button>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Cambiar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"></path></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
+  </div>
+  <div class="readbar" data-readbar></div>
+</header>
+<div class="lesson-wrap">
+  <article class="lesson">
+    <header>
+  <div class="kicker">Módulo 05 · Lección 2 de 3</div>
+  <h1>Métodos y conjuntos de evaluación</h1>
+  <div class="lesson-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 1.8"></path></svg> 11 min de lectura</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5Z"></path><path d="M4 5.5v16M8 7h8M8 11h6"></path></svg> 690 palabras</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="4" y="4" width="6" height="6" rx="1"></rect><rect x="14" y="4" width="6" height="6" rx="1"></rect><rect x="4" y="14" width="6" height="6" rx="1"></rect><rect x="14" y="14" width="6" height="6" rx="1"></rect></svg> 3 apartados</span></div>
+</header>
+    <div class="brief">
+  <div class="brief-k">En esta lección</div>
+  <div><ul><li>Un conjunto dorado cubre casos frecuentes, límites, adversos y preguntas sin respuesta</li><li>Los jueces automáticos escalan, pero deben calibrarse contra revisión humana</li><li>Las pruebas de contrato validan esquema, citas y formato sin otro modelo</li><li>La regresión y la seguridad se evalúan con la misma seriedad que la calidad</li></ul><p>Lee de principio a fin; al terminar, el botón inferior te lleva directo a la siguiente lección.</p></div>
+</div>
+<div class="prose">
+<p class="lead">Una batería de evaluación útil combina casos reales, rúbricas claras y varias formas de puntuar. La revisión humana aporta criterio; los jueces automáticos aportan escala; las pruebas de contrato aportan determinismo. Ninguna sustituye a las otras.</p>
+<figure class="diagram"><svg viewBox="0 0 840 184" role="img" aria-label="Barras comparativas de métricas"><line x1="222.0" y1="140" x2="618.0" y2="140" stroke="#BFC5CF" stroke-width="1.3"/><rect x="242.0" y="67.8" width="84" height="72.2" rx="6" fill="#5B4B8A" opacity="0.9"/><text x="284.0" y="59.8" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#14171C" text-anchor="middle">82%</text><text x="284.0" y="158.0" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#6D7480" text-anchor="middle">Exactitud</text><rect x="378.0" y="59.9" width="84" height="80.1" rx="6" fill="#B06A3B" opacity="0.9"/><text x="420.0" y="51.9" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#14171C" text-anchor="middle">91%</text><text x="420.0" y="158.0" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#6D7480" text-anchor="middle">Fidelidad</text><rect x="514.0" y="71.4" width="84" height="68.6" rx="6" fill="#B06A3B" opacity="0.9"/><text x="556.0" y="63.4" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#14171C" text-anchor="middle">78%</text><text x="556.0" y="158.0" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#6D7480" text-anchor="middle">Relevancia</text></svg><figcaption>Distintas dimensiones, distintas puntuaciones. Un promedio único ocultaría que la relevancia es el punto débil del sistema.</figcaption></figure>
+<h2 id="el-conjunto-dorado">El conjunto dorado</h2>
+<p>Un conjunto dorado es una colección de entradas con la respuesta esperada o, más frecuentemente, con criterios para juzgarla. Debe cubrir los casos frecuentes, los casos límite y los casos adversos. También debe incluir preguntas sin respuesta en el corpus, para comprobar que el sistema sabe decir «no lo sé» en lugar de inventar.</p>
+<p>La construcción importa tanto como el tamaño. Cien casos bien elegidos y revisados valen más que diez mil generados sin criterio. Cada caso debe tener metadatos: origen, dificultad, dimensión que evalúa y fecha. Así se puede analizar por segmentos y detectar que el sistema mejora en promedio pero empeora en un tipo de usuario o de documento.</p>
+<p>El conjunto debe mantenerse separado del material de ajuste. Si los mismos ejemplos se usan para entrenar y evaluar, la métrica mide memoria, no generalización. Una práctica útil es tener un conjunto de desarrollo para iterar y un conjunto de prueba bloqueado que solo se consulta en hitos. Cuando se filtra un caso de prueba, se repone con otro.</p>
+<h2 id="jueces-automaticos-y-revision-humana">Jueces automáticos y revisión humana</h2>
+<p>Los jueces automáticos usan otro modelo para puntuar la salida según una rúbrica. Aportan escala y permiten evaluar miles de casos a bajo coste. Pero tienen sesgos: tienden a preferir respuestas largas, a coincidir con el estilo del juez y a ser inconsistentes en los límites. Un juez no es una verdad objetiva; es un instrumento que hay que calibrar.</p>
+<p>La calibración consiste en comparar las puntuaciones del juez con las de personas en una muestra. Si la correlación es baja, la rúbrica es ambigua o el juez no es adecuado. También conviene usar varios jueces y medir el acuerdo, o pedir al juez que explique su puntuación y revisar las explicaciones. Un juez que acierta el promedio pero falla en los casos críticos es peligroso.</p>
+<p>La revisión humana sigue siendo necesaria para definir criterios, resolver desacuerdos y auditar los casos de alto riesgo. No hace falta revisar todo: se puede muestrear por segmento y priorizar los casos donde el juez y el humano discrepan. Esa revisión selectiva es más eficiente que confiar ciegamente en una puntuación automática o que intentar leer todas las salidas.</p>
+<h2 id="pruebas-de-contrato-y-regresion">Pruebas de contrato y regresión</h2>
+<p>No todo requiere un juez. Si la salida debe ser un JSON con campos concretos, una prueba determinista puede validar el esquema, los tipos y los rangos. Si la respuesta debe citar una fuente, se puede comprobar que la cita existe y que el fragmento contiene la afirmación. Estas pruebas son rápidas, baratas y no dependen de otro modelo.</p>
+<p>Las pruebas de regresión comparan el comportamiento actual con una línea base. Se ejecutan cuando cambia el prompt, el modelo, el índice o una herramienta. No solo detectan mejoras y retrocesos: también documentan decisiones. Si un cambio mejora la exactitud pero empeora la latencia, la comparación permite decidir con datos en lugar de opiniones.</p>
+<p>La batería debe cubrir seguridad además de calidad: intentos de inyección de prompt, solicitudes de datos personales, contenido dañino, sesgos conocidos y respuestas fuera de política. Estos casos no se evalúan solo por su frecuencia, sino por su gravedad. Un solo fallo crítico puede bloquear un despliegue aunque la media sea excelente.</p>
+<aside class="lesson-extra keypoints"><h2 id="ideas-clave">Ideas clave</h2><ul><li>Elige casos por cobertura y dificultad, no por volumen.</li><li>Mantén un conjunto de prueba separado del material de ajuste.</li><li>Calibra el juez automático con una muestra revisada por personas.</li><li>Añade pruebas deterministas para esquemas y citas.</li><li>Bloquea el despliegue ante fallos críticos, aunque la media sea buena.</li></ul></aside>
+<aside class="lesson-extra example"><h2 id="caso">Caso concreto</h2><p>Un equipo de atención al cliente usa un juez automático para puntuar 5.000 respuestas. El juez premia las respuestas largas y el equipo empieza a generar párrafos innecesarios. Al comparar con 200 revisiones humanas, descubren el sesgo y cambian la rúbrica para penalizar la verbosidad. La calidad percibida mejora y el coste por respuesta baja.</p></aside>
+<aside class="lesson-extra caution"><h2 id="cuidado">Cuidado</h2><p>Un juez automático entrenado o configurado con el mismo modelo que genera puede compartir sus errores. Usa un modelo distinto, una rúbrica explícita y una muestra humana para detectar la complicidad.</p></aside>
+</div>
+    <section class="finish">
+  <div class="eyebrow">Siguiente lección</div>
+  <h2>Evaluación en producción y red teaming</h2>
+  <p>Continúa la lectura sin volver al índice. También puedes usar la flecha → del teclado.</p>
+  <div class="finish-actions">
+    <a class="btn btn-cream" href="llmopsm5l3.html" data-complete-link="llmopsm5l2">Completar y seguir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    <a class="quiet" href="llmopsm5l3.html">Saltar sin completar</a>
+  </div>
+  <div class="finish-prev"><a href="llmopsm5l1.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg> Anterior: Por qué evaluar es distinto</a></div>
+</section>
+  </article>
+<aside class="toc" aria-label="En esta página"><div class="toc-label">En esta página</div><a href="#el-conjunto-dorado">El conjunto dorado</a><a href="#jueces-automaticos-y-revision-humana">Jueces automáticos y revisión humana</a><a href="#pruebas-de-contrato-y-regresion">Pruebas de contrato y regresión</a><a href="#ideas-clave">Ideas clave</a><a href="#caso">Caso concreto</a><a href="#cuidado">Cuidado</a></aside>
+</div>
+</main>
+<nav class="dock" aria-label="Navegación entre lecciones">
+  <a class="dock-btn" href="llmopsm5l1.html" aria-label="Lección anterior: Por qué evaluar es distinto" title="Anterior (←)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg></a>
+  <div class="dock-mid"><span>Paso 18 / 28</span><i><b data-dockbar></b></i></div>
+  <a class="dock-next" href="llmopsm5l3.html" title="Siguiente (→)">Siguiente <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</nav>
+<div class="searchbox" data-search role="dialog" aria-modal="true" aria-label="Buscar en el curso">
+  <div class="search-panel">
+    <div class="search-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg><input class="search-input" type="search" placeholder="Busca una lección o un tema…" aria-label="Buscar una lección o un tema" autocomplete="off"><button class="search-close" type="button" data-search-close>ESC</button></div>
+    <div class="search-results"></div>
+    <div class="sr-hint"><span>↑ ↓ para navegar · Enter para abrir</span><span>Esc para cerrar</span></div>
+  </div>
+</div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.LLMOPS={"total":28,"current":"llmopsm5l2","next":{"title":"Evaluación en producción y red teaming","href":"llmopsm5l3.html"},"prev":{"title":"Por qué evaluar es distinto","href":"llmopsm5l1.html"},"modules":[{"num":"01","title":"Del modelo a la producción","lessons":[{"id":"llmopsm1l1","num":1,"lnum":1,"title":"Qué es un modelo de lenguaje","href":"llmopsm1l1.html","kind":"lesson","search":"modelo lenguaje fundacional generativo transformer atención token contexto preentrenamiento ajuste fino probabilidad inferencia"},{"id":"llmopsm1l2","num":2,"lnum":2,"title":"Arquitecturas y familias","href":"llmopsm1l2.html","kind":"lesson","search":"arquitectura encoder decoder secuencia secuencia bert gpt t5 espacio estados mamba mezcla expertos modelo pequeño especializado multimodal"},{"id":"llmopsm1l3","num":3,"lnum":3,"title":"Elegir modelo sin enamorarse","href":"llmopsm1l3.html","kind":"lesson","search":"elegir modelo benchmark abierto propietario licencia coste latencia privacidad evaluación portabilidad build buy"},{"id":"llmopsm1q","num":4,"lnum":4,"title":"Cierre del módulo 01","href":"llmopsm1q.html","kind":"quiz","search":"cierre módulo 01 modelo lenguaje transformer arquitectura encoder decoder elección benchmark coste latencia licencia"}]},{"num":"02","title":"El marco LLMOps","lessons":[{"id":"llmopsm2l1","num":1,"lnum":1,"title":"Por qué MLOps no basta","href":"llmopsm2l1.html","kind":"lesson","search":"llmops mlops devops marco operativo diferencias datos escala adaptación evaluación robustez seguridad ciclo vida"},{"id":"llmopsm2l2","num":2,"lnum":2,"title":"Los cuatro objetivos","href":"llmopsm2l2.html","kind":"lesson","search":"objetivos seguridad fiabilidad escalabilidad robustez slo sla kpi latencia throughput disponibilidad métricas tablero"},{"id":"llmopsm2l3","num":3,"lnum":3,"title":"Equipos, roles y madurez","href":"llmopsm2l3.html","kind":"lesson","search":"equipos roles ingeniero llmops datos ia científico plataforma seguridad madurez nivel documentación evaluación gobernanza contratar"},{"id":"llmopsm2q","num":4,"lnum":4,"title":"Cierre del módulo 02","href":"llmopsm2q.html","kind":"quiz","search":"cierre módulo 02 llmops mlops marco operativo objetivos slo sla kpi equipos roles madurez gobernanza"}]},{"num":"03","title":"Aplicaciones y casos de uso","lessons":[{"id":"llmopsm3l1","num":1,"lnum":1,"title":"Conocimiento y recuperación","href":"llmopsm3l1.html","kind":"lesson","search":"rag recuperación conocimiento embeddings índice vectorial fragmentación chunking citas grounding búsqueda híbrida reordenación"},{"id":"llmopsm3l2","num":2,"lnum":2,"title":"Lenguaje, voz y recomendación","href":"llmopsm3l2.html","kind":"lesson","search":"traducción multilingüe voz habla transcripción síntesis recomendación personalización multimodal latencia interrupción"},{"id":"llmopsm3l3","num":3,"lnum":3,"title":"Agentes y sistemas agénticos","href":"llmopsm3l3.html","kind":"lesson","search":"agente agentes herramientas autonomía planificación trayectoria permisos sandbox escalado humano control presupuesto"},{"id":"llmopsm3q","num":4,"lnum":4,"title":"Cierre del módulo 03","href":"llmopsm3q.html","kind":"quiz","search":"cierre módulo 03 rag recuperación traducción voz recomendación agentes herramientas autonomía trayectoria"}]},{"num":"04","title":"Datos y contexto","lessons":[{"id":"llmopsm4l1","num":1,"lnum":1,"title":"Ingeniería de datos para LLM","href":"llmopsm4l1.html","kind":"lesson","search":"datos corpus recolección limpieza deduplicación toxicidad diversidad privacidad anonimización datos sintéticos versionado linaje"},{"id":"llmopsm4l2","num":2,"lnum":2,"title":"Fragmentar, indexar y recuperar","href":"llmopsm4l2.html","kind":"lesson","search":"fragmentación chunking embeddings índice vectorial búsqueda híbrida bm25 reordenación top-k permisos reindexación"},{"id":"llmopsm4l3","num":3,"lnum":3,"title":"Contexto, prompts y adaptación","href":"llmopsm4l3.html","kind":"lesson","search":"contexto prompt sistema few-shot ejemplos ajuste fino lora peft rag grafo conocimiento adaptación formato"},{"id":"llmopsm4q","num":4,"lnum":4,"title":"Cierre del módulo 04","href":"llmopsm4q.html","kind":"quiz","search":"cierre módulo 04 datos corpus fragmentación índice búsqueda permisos prompt rag ajuste lora contexto"}]},{"num":"05","title":"Evaluación","lessons":[{"id":"llmopsm5l1","num":1,"lnum":1,"title":"Por qué evaluar es distinto","href":"llmopsm5l1.html","kind":"lesson","search":"evaluación generativa bleu rouge rúbrica calidad fidelidad formato tarea sistema reproducibilidad umbral"},{"id":"llmopsm5l2","num":2,"lnum":2,"title":"Métodos y conjuntos de evaluación","href":"llmopsm5l2.html","kind":"lesson","search":"conjunto dorado evaluación jueces automáticos llm as judge rúbrica calibración revisión humana contrato esquema regresión seguridad"},{"id":"llmopsm5l3","num":3,"lnum":3,"title":"Evaluación en producción y red teaming","href":"llmopsm5l3.html","kind":"lesson","search":"producción evaluación online a b canary feedback deriva datos modelo red teaming seguridad inyección prompt incidente"},{"id":"llmopsm5q","num":4,"lnum":4,"title":"Cierre del módulo 05","href":"llmopsm5q.html","kind":"quiz","search":"cierre módulo 05 evaluación conjunto dorado jueces rúbrica calibración producción deriva red teaming seguridad"}]},{"num":"06","title":"Inferencia y plataforma","lessons":[{"id":"llmopsm6l1","num":1,"lnum":1,"title":"Latencia y rendimiento","href":"llmopsm6l1.html","kind":"lesson","search":"latencia tiempo primer token throughput p50 p99 batching concurrencia streaming caché prefijos contexto rendimiento"},{"id":"llmopsm6l2","num":2,"lnum":2,"title":"Servir modelos","href":"llmopsm6l2.html","kind":"lesson","search":"servir modelos api gestionada autohospedaje gpu cuantización destilación vllm tgi batching autoescalado capacidad"},{"id":"llmopsm6l3","num":3,"lnum":3,"title":"Coste y capacidad","href":"llmopsm6l3.html","kind":"lesson","search":"coste tokens tarea economía unitaria enrutamiento cascada presupuesto capacidad planificación margen proveedor"},{"id":"llmopsm6q","num":4,"lnum":4,"title":"Cierre del módulo 06","href":"llmopsm6q.html","kind":"quiz","search":"cierre módulo 06 latencia throughput serving gpu cuantización autoescalado coste enrutamiento capacidad"}]},{"num":"07","title":"Operación, gobierno y futuro","lessons":[{"id":"llmopsm7l1","num":1,"lnum":1,"title":"Observabilidad y fiabilidad","href":"llmopsm7l1.html","kind":"lesson","search":"observabilidad trazas logs métricas fiabilidad incidente postmortem reversión degradación respaldo alerta slo"},{"id":"llmopsm7l2","num":2,"lnum":2,"title":"Seguridad, privacidad y gobierno","href":"llmopsm7l2.html","kind":"lesson","search":"seguridad privacidad gobierno inyección prompt fuga datos permisos rgpd hipaa guardrail auditoría anonimización proveedor"},{"id":"llmopsm7l3","num":3,"lnum":3,"title":"Madurez, carrera y futuro","href":"llmopsm7l3.html","kind":"lesson","search":"madurez carrera futuro llmops mezcla expertos memoria grafo neurosimbiótico regulación evaluación habilidades equipo"},{"id":"llmopsm7q","num":4,"lnum":4,"title":"Cierre del módulo 07","href":"llmopsm7q.html","kind":"quiz","search":"cierre módulo 07 observabilidad seguridad gobierno madurez futuro carrera trazas permisos auditoría"}]}]};</script>
+<script src="js/curso.js"></script>
+</body>
+</html>
